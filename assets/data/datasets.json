@@ -29,6 +29,35 @@
     "last_checked": "2026-03-26T22:12:59.449Z"
   },
   {
+    "id": "stindardlogic-adversarial-robustness-dpo-100k",
+    "name": "adversarial-robustness-dpo-100k",
+    "description": "HuggingFace dataset: stindardlogic/adversarial-robustness-dpo-100k",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/stindardlogic/adversarial-robustness-dpo-100k",
+    "size": "",
+    "license": "apache-2.0",
+    "year": 2026,
+    "tags": [
+      "task_categories:text-generation",
+      "language:en",
+      "format:json",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:polars",
+      "library:mlcroissant"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 75,
+    "last_checked": "2026-12-28T00:25:59.870Z"
+  },
+  {
     "id": "perkinsfund-traceix-ai-security-telemetry",
     "name": "traceix-ai-security-telemetry",
     "description": "HuggingFace dataset: PerkinsFund/traceix-ai-security-telemetry",
@@ -56,6 +85,151 @@
     ],
     "relevance_score": 60,
     "last_checked": "2026-03-26T22:12:58.231Z"
+  },
+  {
+    "id": "manusagents-omni-frontier-distillation-sft-cyber-security-coding-dataset-collection-v2",
+    "name": "Omni-Frontier-Distillation-SFT-Cyber-security-Coding-dataset-collection-v2",
+    "description": "HuggingFace dataset: Manusagents/Omni-Frontier-Distillation-SFT-Cyber-security-Coding-dataset-collection-v2",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/Manusagents/Omni-Frontier-Distillation-SFT-Cyber-security-Coding-dataset-collection-v2",
+    "size": "",
+    "license": "other",
+    "year": 2026,
+    "tags": [
+      "task_categories:text-generation",
+      "task_categories:question-answering",
+      "language:en",
+      "format:parquet",
+      "modality:tabular",
+      "modality:text",
+      "library:datasets",
+      "library:pandas"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 60,
+    "last_checked": "2026-12-28T00:25:52.229Z"
+  },
+  {
+    "id": "whitzardagent-cybersecurity-100b",
+    "name": "CyberSecurity-100B",
+    "description": "HuggingFace dataset: WhitzardAgent/CyberSecurity-100B",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/WhitzardAgent/CyberSecurity-100B",
+    "size": "",
+    "license": "apache-2.0",
+    "year": 2026,
+    "tags": [
+      "task_categories:text-generation",
+      "task_ids:language-modeling",
+      "annotations_creators:machine-generated",
+      "language_creators:found",
+      "source_datasets:nvidia/Nemotron-CC-v2",
+      "source_datasets:openbmb/Ultra-FineWeb-L3",
+      "source_datasets:openbmb/Ultra-FineWeb",
+      "source_datasets:Fineweb-Edu-Chinese-V2.1"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 60,
+    "last_checked": "2026-12-28T00:26:06.435Z"
+  },
+  {
+    "id": "ayi-nedjimi-ransomware-playbooks-en",
+    "name": "ransomware-playbooks-en",
+    "description": "HuggingFace dataset: AYI-NEDJIMI/ransomware-playbooks-en",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/AYI-NEDJIMI/ransomware-playbooks-en",
+    "size": "",
+    "license": "apache-2.0",
+    "year": 2026,
+    "tags": [
+      "task_categories:question-answering",
+      "task_categories:text-classification",
+      "source_datasets:original",
+      "language:en",
+      "region:us",
+      "cybersecurity",
+      "ayinedjimi-consultants",
+      "en"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 60,
+    "last_checked": "2026-12-28T00:26:12.974Z"
+  },
+  {
+    "id": "ayi-nedjimi-ransomware-playbooks-fr",
+    "name": "ransomware-playbooks-fr",
+    "description": "HuggingFace dataset: AYI-NEDJIMI/ransomware-playbooks-fr",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/AYI-NEDJIMI/ransomware-playbooks-fr",
+    "size": "",
+    "license": "apache-2.0",
+    "year": 2026,
+    "tags": [
+      "task_categories:question-answering",
+      "task_categories:text-classification",
+      "source_datasets:original",
+      "language:fr",
+      "region:us",
+      "cybersecurity",
+      "ayinedjimi-consultants",
+      "fr"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 60,
+    "last_checked": "2026-12-28T00:26:12.974Z"
+  },
+  {
+    "id": "electricsheepafrica-africa-mobile-ransomware",
+    "name": "africa-mobile-ransomware",
+    "description": "HuggingFace dataset: electricsheepafrica/africa-mobile-ransomware",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/electricsheepafrica/africa-mobile-ransomware",
+    "size": "",
+    "license": "other",
+    "year": 2026,
+    "tags": [
+      "task_categories:tabular-classification",
+      "task_categories:tabular-regression",
+      "multilinguality:monolingual",
+      "language:en",
+      "format:parquet",
+      "modality:tabular",
+      "modality:text",
+      "library:datasets"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 60,
+    "last_checked": "2026-12-28T00:26:12.974Z"
   },
   {
     "id": "dattaraj-security-attacks-mitre",
@@ -172,6 +346,383 @@
     ],
     "relevance_score": 45,
     "last_checked": "2026-03-26T22:13:03.142Z"
+  },
+  {
+    "id": "adityabhushannagar-cyber-security-clone",
+    "name": "cyber-security-clone",
+    "description": "HuggingFace dataset: adityabhushannagar/cyber-security-clone",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/adityabhushannagar/cyber-security-clone",
+    "size": "",
+    "license": "apache-2.0",
+    "year": 2026,
+    "tags": [
+      "task_categories:text-generation",
+      "task_categories:question-answering",
+      "language:en",
+      "format:json",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:polars"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 45,
+    "last_checked": "2026-12-28T00:25:52.229Z"
+  },
+  {
+    "id": "zia-data-labs-securityevents1b",
+    "name": "SecurityEvents1B",
+    "description": "HuggingFace dataset: Zia-Data-Labs/SecurityEvents1B",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/Zia-Data-Labs/SecurityEvents1B",
+    "size": "",
+    "license": "other",
+    "year": 2026,
+    "tags": [
+      "task_categories:tabular-classification",
+      "task_categories:tabular-regression",
+      "task_categories:text-classification",
+      "language:en",
+      "format:parquet",
+      "modality:tabular",
+      "modality:text",
+      "library:datasets"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 45,
+    "last_checked": "2026-12-28T00:25:52.229Z"
+  },
+  {
+    "id": "lilambd-security-daily",
+    "name": "security-daily",
+    "description": "HuggingFace dataset: Lilambd/security-daily",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/Lilambd/security-daily",
+    "size": "",
+    "license": "cc-by-4.0",
+    "year": 2026,
+    "tags": [
+      "task_categories:time-series-forecasting",
+      "language:en",
+      "language:ja",
+      "format:csv",
+      "modality:tabular",
+      "modality:text",
+      "library:datasets",
+      "library:dask"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 45,
+    "last_checked": "2026-12-28T00:25:52.229Z"
+  },
+  {
+    "id": "poisonedchicken-deepfake-adversarial-transfer",
+    "name": "deepfake-adversarial-transfer",
+    "description": "HuggingFace dataset: poisonedchicken/deepfake-adversarial-transfer",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/poisonedchicken/deepfake-adversarial-transfer",
+    "size": "",
+    "license": "cc-by-nc-4.0",
+    "year": 2026,
+    "tags": [
+      "task_categories:image-classification",
+      "modality:image",
+      "arxiv:2609.10002",
+      "region:us",
+      "image",
+      "deepfake-detection",
+      "adversarial-examples",
+      "adversarial-robustness"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 45,
+    "last_checked": "2026-12-28T00:25:53.315Z"
+  },
+  {
+    "id": "neurips-2026-mlintern-repro-sr-adversarial-defense-repro",
+    "name": "sr-adversarial-defense-repro",
+    "description": "HuggingFace dataset: Neurips-2026-MLIntern-Repro/sr-adversarial-defense-repro",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/Neurips-2026-MLIntern-Repro/sr-adversarial-defense-repro",
+    "size": "",
+    "license": "mit",
+    "year": 2026,
+    "tags": [
+      "arxiv:2510.03224",
+      "arxiv:2303.13846",
+      "region:us",
+      "reproducibility",
+      "adversarial-robustness",
+      "cifar10",
+      "neurips-2026",
+      "format:agent-traces"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 45,
+    "last_checked": "2026-12-28T00:25:53.315Z"
+  },
+  {
+    "id": "zia-data-labs-malware200m",
+    "name": "Malware200M",
+    "description": "HuggingFace dataset: Zia-Data-Labs/Malware200M",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/Zia-Data-Labs/Malware200M",
+    "size": "",
+    "license": "other",
+    "year": 2026,
+    "tags": [
+      "task_categories:tabular-classification",
+      "task_categories:tabular-regression",
+      "language:en",
+      "format:parquet",
+      "modality:tabular",
+      "modality:text",
+      "library:datasets",
+      "library:pandas"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 45,
+    "last_checked": "2026-12-28T00:26:03.177Z"
+  },
+  {
+    "id": "jordan123234-malware-families-catalog",
+    "name": "malware-families-catalog",
+    "description": "HuggingFace dataset: Jordan123234/malware-families-catalog",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/Jordan123234/malware-families-catalog",
+    "size": "",
+    "license": "apache-2.0",
+    "year": 2026,
+    "tags": [
+      "language:en",
+      "format:parquet",
+      "modality:tabular",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:polars",
+      "library:mlcroissant"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 45,
+    "last_checked": "2026-12-28T00:26:03.177Z"
+  },
+  {
+    "id": "jescy525-cypher-malware-research-cc-by-nc",
+    "name": "cypher-malware-research-cc-by-nc",
+    "description": "HuggingFace dataset: jescy525/cypher-malware-research-cc-by-nc",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/jescy525/cypher-malware-research-cc-by-nc",
+    "size": "",
+    "license": "cc-by-nc-sa-4.0",
+    "year": 2026,
+    "tags": [
+      "region:us",
+      "malware",
+      "security-research",
+      "cape-sandbox",
+      "trojan",
+      "ransomware",
+      "defensive-security",
+      "non-commercial"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 45,
+    "last_checked": "2026-12-28T00:26:03.177Z"
+  },
+  {
+    "id": "circl-vulnerability-attack-techniques",
+    "name": "vulnerability-attack-techniques",
+    "description": "HuggingFace dataset: CIRCL/vulnerability-attack-techniques",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/CIRCL/vulnerability-attack-techniques",
+    "size": "",
+    "license": "cc-by-4.0",
+    "year": 2026,
+    "tags": [
+      "task_categories:text-classification",
+      "language:en",
+      "format:parquet",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:polars",
+      "library:mlcroissant"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 45,
+    "last_checked": "2026-12-28T00:26:04.259Z"
+  },
+  {
+    "id": "threatcluster-ransomware-leak-site-victims",
+    "name": "ransomware-leak-site-victims",
+    "description": "HuggingFace dataset: threatcluster/ransomware-leak-site-victims",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/threatcluster/ransomware-leak-site-victims",
+    "size": "",
+    "license": "cc-by-nc-4.0",
+    "year": 2026,
+    "tags": [
+      "task_categories:tabular-classification",
+      "task_categories:time-series-forecasting",
+      "format:json",
+      "modality:tabular",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:polars"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 45,
+    "last_checked": "2026-12-28T00:26:12.974Z"
+  },
+  {
+    "id": "agentdatafeed-ransomware-claims",
+    "name": "ransomware-claims",
+    "description": "HuggingFace dataset: agentdatafeed/ransomware-claims",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/agentdatafeed/ransomware-claims",
+    "size": "",
+    "license": "cc-by-4.0",
+    "year": 2026,
+    "tags": [
+      "task_categories:text-retrieval",
+      "language:en",
+      "format:json",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:polars",
+      "library:mlcroissant"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 45,
+    "last_checked": "2026-12-28T00:26:12.974Z"
+  },
+  {
+    "id": "electricsheepafrica-africa-ransomware-dataset",
+    "name": "africa-ransomware-dataset",
+    "description": "HuggingFace dataset: electricsheepafrica/africa-ransomware-dataset",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/electricsheepafrica/africa-ransomware-dataset",
+    "size": "",
+    "license": "other",
+    "year": 2026,
+    "tags": [
+      "task_categories:tabular-classification",
+      "task_categories:tabular-regression",
+      "multilinguality:monolingual",
+      "language:en",
+      "format:parquet",
+      "modality:tabular",
+      "modality:text",
+      "library:datasets"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 45,
+    "last_checked": "2026-12-28T00:26:12.974Z"
+  },
+  {
+    "id": "electricsheepafrica-africa-ransomware-as-a-service",
+    "name": "africa-ransomware-as-a-service",
+    "description": "HuggingFace dataset: electricsheepafrica/africa-ransomware-as-a-service",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/electricsheepafrica/africa-ransomware-as-a-service",
+    "size": "",
+    "license": "other",
+    "year": 2026,
+    "tags": [
+      "task_categories:tabular-classification",
+      "task_categories:tabular-regression",
+      "multilinguality:monolingual",
+      "language:en",
+      "format:parquet",
+      "modality:tabular",
+      "modality:text",
+      "library:datasets"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 45,
+    "last_checked": "2026-12-28T00:26:12.974Z"
   },
   {
     "id": "rogue-security-prompt-injections-benchmark",
@@ -745,6 +1296,1224 @@
     ],
     "relevance_score": 30,
     "last_checked": "2026-03-26T22:13:06.810Z"
+  },
+  {
+    "id": "manusagents-cyber-security-100m",
+    "name": "cyber-security-100m",
+    "description": "HuggingFace dataset: Manusagents/cyber-security-100m",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/Manusagents/cyber-security-100m",
+    "size": "",
+    "license": "apache-2.0",
+    "year": 2026,
+    "tags": [
+      "task_categories:text-classification",
+      "task_categories:graph-ml",
+      "language:en",
+      "modality:tabular",
+      "modality:text",
+      "region:us",
+      "cybersecurity",
+      "intrusion-detection"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:25:52.229Z"
+  },
+  {
+    "id": "zia-data-labs-securityincidentresponse200m",
+    "name": "SecurityIncidentResponse200M",
+    "description": "HuggingFace dataset: Zia-Data-Labs/SecurityIncidentResponse200M",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/Zia-Data-Labs/SecurityIncidentResponse200M",
+    "size": "",
+    "license": "other",
+    "year": 2026,
+    "tags": [
+      "task_categories:tabular-classification",
+      "task_categories:tabular-regression",
+      "task_categories:text-classification",
+      "language:en",
+      "format:parquet",
+      "modality:tabular",
+      "modality:text",
+      "library:datasets"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:25:52.229Z"
+  },
+  {
+    "id": "secmlr-llm-fv-security-targets",
+    "name": "llm-fv-security-targets",
+    "description": "HuggingFace dataset: secmlr/llm-fv-security-targets",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/secmlr/llm-fv-security-targets",
+    "size": "",
+    "license": "other",
+    "year": 2026,
+    "tags": [
+      "task_categories:text-generation",
+      "format:json",
+      "modality:tabular",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:polars",
+      "library:mlcroissant"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:25:52.229Z"
+  },
+  {
+    "id": "looni-lab-adversarial-delegation-ai-economic-misalignment-traces",
+    "name": "Adversarial-Delegation-AI-Economic-Misalignment-traces",
+    "description": "HuggingFace dataset: looni-lab/Adversarial-Delegation-AI-Economic-Misalignment-traces",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/looni-lab/Adversarial-Delegation-AI-Economic-Misalignment-traces",
+    "size": "",
+    "license": "mit",
+    "year": 2026,
+    "tags": [
+      "region:us"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:25:53.315Z"
+  },
+  {
+    "id": "scam-ai-age-adversarial-attack",
+    "name": "age-adversarial-attack",
+    "description": "HuggingFace dataset: Scam-AI/age-adversarial-attack",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/Scam-AI/age-adversarial-attack",
+    "size": "",
+    "license": "cc-by-nc-sa-4.0",
+    "year": 2026,
+    "tags": [
+      "task_categories:image-classification",
+      "language:en",
+      "format:imagefolder",
+      "modality:image",
+      "library:datasets",
+      "library:mlcroissant",
+      "arxiv:2602.19539",
+      "arxiv:2602.07815"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:25:53.315Z"
+  },
+  {
+    "id": "snooow1029-advwave-adversarial-audio",
+    "name": "advwave-adversarial-audio",
+    "description": "HuggingFace dataset: Snooow1029/advwave-adversarial-audio",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/Snooow1029/advwave-adversarial-audio",
+    "size": "",
+    "license": "mit",
+    "year": 2026,
+    "tags": [
+      "task_categories:audio-classification",
+      "modality:audio",
+      "modality:text",
+      "region:us",
+      "adversarial",
+      "audio-jailbreak",
+      "red-teaming",
+      "ai-safety"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:25:53.315Z"
+  },
+  {
+    "id": "amanyagami-viyog-adversarial",
+    "name": "viyog-adversarial",
+    "description": "HuggingFace dataset: amanyagami/viyog-adversarial",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/amanyagami/viyog-adversarial",
+    "size": "",
+    "license": "mit",
+    "year": 2026,
+    "tags": [
+      "task_categories:image-classification",
+      "library:datasets",
+      "library:mlcroissant",
+      "region:us",
+      "adversarial-examples",
+      "robustness",
+      "ood-detection",
+      "viyog"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:25:53.315Z"
+  },
+  {
+    "id": "ipeirotis-adversarial-oral-exam-calls",
+    "name": "adversarial-oral-exam-calls",
+    "description": "HuggingFace dataset: ipeirotis/adversarial-oral-exam-calls",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/ipeirotis/adversarial-oral-exam-calls",
+    "size": "",
+    "license": "cc-by-4.0",
+    "year": 2026,
+    "tags": [
+      "task_categories:text-classification",
+      "task_categories:automatic-speech-recognition",
+      "language:en",
+      "language:ru",
+      "format:json",
+      "modality:audio",
+      "modality:tabular",
+      "modality:text"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:25:53.315Z"
+  },
+  {
+    "id": "reshabhs-spml_chatbot_prompt_injection",
+    "name": "SPML_Chatbot_Prompt_Injection",
+    "description": "HuggingFace dataset: reshabhs/SPML_Chatbot_Prompt_Injection",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/reshabhs/SPML_Chatbot_Prompt_Injection",
+    "size": "",
+    "license": "mit",
+    "year": 2026,
+    "tags": [
+      "task_categories:text-classification",
+      "language:en",
+      "format:csv",
+      "modality:tabular",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:polars"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:25:54.414Z"
+  },
+  {
+    "id": "yanismiraoui-prompt_injections_v2",
+    "name": "prompt_injections_v2",
+    "description": "HuggingFace dataset: yanismiraoui/prompt_injections_v2",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/yanismiraoui/prompt_injections_v2",
+    "size": "",
+    "license": "apache-2.0",
+    "year": 2026,
+    "tags": [
+      "task_categories:text-classification",
+      "multilinguality:multilingual",
+      "language:en",
+      "language:fr",
+      "language:de",
+      "language:es",
+      "language:pt",
+      "language:it"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:25:54.415Z"
+  },
+  {
+    "id": "albert-cac-vla-backdoor-attack",
+    "name": "vla-backdoor-attack",
+    "description": "HuggingFace dataset: Albert-CAC/vla-backdoor-attack",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/Albert-CAC/vla-backdoor-attack",
+    "size": "",
+    "license": "",
+    "year": 2026,
+    "tags": [
+      "region:us"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:25:56.598Z"
+  },
+  {
+    "id": "luckychao-chat-models-backdoor-attacking",
+    "name": "Chat-Models-Backdoor-Attacking",
+    "description": "HuggingFace dataset: luckychao/Chat-Models-Backdoor-Attacking",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/luckychao/Chat-Models-Backdoor-Attacking",
+    "size": "",
+    "license": "",
+    "year": 2026,
+    "tags": [
+      "task_categories:question-answering",
+      "language:en",
+      "region:us"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:25:56.598Z"
+  },
+  {
+    "id": "abbasfar-backdoor_attack_evaluation_dataset",
+    "name": "backdoor_attack_evaluation_dataset",
+    "description": "HuggingFace dataset: abbasfar/backdoor_attack_evaluation_dataset",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/abbasfar/backdoor_attack_evaluation_dataset",
+    "size": "",
+    "license": "",
+    "year": 2026,
+    "tags": [
+      "format:imagefolder",
+      "modality:image",
+      "library:datasets",
+      "library:mlcroissant",
+      "region:us"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:25:56.598Z"
+  },
+  {
+    "id": "kevynf-llm-graph-poisoning-data",
+    "name": "llm-graph-poisoning-data",
+    "description": "HuggingFace dataset: Kevynf/llm-graph-poisoning-data",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/Kevynf/llm-graph-poisoning-data",
+    "size": "",
+    "license": "cc-by-4.0",
+    "year": 2026,
+    "tags": [
+      "task_categories:graph-ml",
+      "language:en",
+      "format:parquet",
+      "modality:tabular",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:polars"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:25:58.786Z"
+  },
+  {
+    "id": "scale-safety-research-synth_docs_honly_and_claude_situational_adversarial_robustness",
+    "name": "synth_docs_honly_and_claude_situational_adversarial_robustness",
+    "description": "HuggingFace dataset: scale-safety-research/synth_docs_honly_and_claude_situational_adversarial_robustness",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/scale-safety-research/synth_docs_honly_and_claude_situational_adversarial_robustness",
+    "size": "",
+    "license": "",
+    "year": 2026,
+    "tags": [
+      "format:parquet",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:mlcroissant",
+      "library:polars",
+      "region:us"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:25:59.870Z"
+  },
+  {
+    "id": "sabaridsnfuji-repro-a-coin-flip-for-safety-llm-judges-fail-to-reliably-measure-adversarial-robustness",
+    "name": "repro-a-coin-flip-for-safety-llm-judges-fail-to-reliably-measure-adversarial-robustness",
+    "description": "HuggingFace dataset: sabaridsnfuji/repro-a-coin-flip-for-safety-llm-judges-fail-to-reliably-measure-adversarial-robustness",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/sabaridsnfuji/repro-a-coin-flip-for-safety-llm-judges-fail-to-reliably-measure-adversarial-robustness",
+    "size": "",
+    "license": "",
+    "year": 2026,
+    "tags": [
+      "format:json",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:polars",
+      "library:mlcroissant",
+      "region:us"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:25:59.870Z"
+  },
+  {
+    "id": "mathaiml5-adversarial-vision-transformers-robustness",
+    "name": "adversarial-vision-transformers-robustness",
+    "description": "HuggingFace dataset: mathaiml5/adversarial-vision-transformers-robustness",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/mathaiml5/adversarial-vision-transformers-robustness",
+    "size": "",
+    "license": "",
+    "year": 2026,
+    "tags": [
+      "format:parquet",
+      "modality:image",
+      "modality:tabular",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:polars",
+      "library:mlcroissant"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:25:59.870Z"
+  },
+  {
+    "id": "emgena-automated_redteaming_adversarial_jailbreak_eval_teaser",
+    "name": "automated_redteaming_adversarial_jailbreak_eval_teaser",
+    "description": "HuggingFace dataset: emgena/automated_redteaming_adversarial_jailbreak_eval_teaser",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/emgena/automated_redteaming_adversarial_jailbreak_eval_teaser",
+    "size": "",
+    "license": "cc-by-nc-4.0",
+    "year": 2026,
+    "tags": [
+      "language:en",
+      "language:de",
+      "format:parquet",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:polars",
+      "library:mlcroissant"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:26:02.091Z"
+  },
+  {
+    "id": "emgena-cybersec_jailbreak_redteaming_defense_teaser",
+    "name": "cybersec_jailbreak_redteaming_defense_teaser",
+    "description": "HuggingFace dataset: emgena/cybersec_jailbreak_redteaming_defense_teaser",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/emgena/cybersec_jailbreak_redteaming_defense_teaser",
+    "size": "",
+    "license": "cc-by-nc-4.0",
+    "year": 2026,
+    "tags": [
+      "language:en",
+      "language:de",
+      "format:parquet",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:polars",
+      "library:mlcroissant"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:26:02.091Z"
+  },
+  {
+    "id": "galtea-ai-galtea-red-teaming-clustered-data",
+    "name": "galtea-red-teaming-clustered-data",
+    "description": "HuggingFace dataset: Galtea-AI/galtea-red-teaming-clustered-data",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/Galtea-AI/galtea-red-teaming-clustered-data",
+    "size": "",
+    "license": "cc-by-nc-4.0",
+    "year": 2026,
+    "tags": [
+      "task_categories:text-generation",
+      "language:en",
+      "format:csv",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:polars",
+      "library:mlcroissant"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:26:02.092Z"
+  },
+  {
+    "id": "thcrull-win-exe-malware-analysis",
+    "name": "win-exe-malware-analysis",
+    "description": "HuggingFace dataset: Thcrull/win-exe-malware-analysis",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/Thcrull/win-exe-malware-analysis",
+    "size": "",
+    "license": "mit",
+    "year": 2026,
+    "tags": [
+      "task_categories:text-classification",
+      "language:en",
+      "doi:10.57967/hf/10720",
+      "region:us",
+      "malware-analysis",
+      "dynamic-analysis",
+      "capev2",
+      "qwen"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:26:03.177Z"
+  },
+  {
+    "id": "mouatez-windows-malware-incomplete-evidence",
+    "name": "windows-malware-incomplete-evidence",
+    "description": "HuggingFace dataset: Mouatez/windows-malware-incomplete-evidence",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/Mouatez/windows-malware-incomplete-evidence",
+    "size": "",
+    "license": "cc-by-4.0",
+    "year": 2026,
+    "tags": [
+      "task_categories:text-classification",
+      "task_categories:feature-extraction",
+      "language:en",
+      "modality:tabular",
+      "modality:text",
+      "arxiv:2612.16544",
+      "region:us",
+      "malware"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:26:03.177Z"
+  },
+  {
+    "id": "emulsazib-aether-malware-dataset",
+    "name": "AETHER-Malware-Dataset",
+    "description": "HuggingFace dataset: emulsazib/AETHER-Malware-Dataset",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/emulsazib/AETHER-Malware-Dataset",
+    "size": "",
+    "license": "other",
+    "year": 2026,
+    "tags": [
+      "task_categories:text-generation",
+      "task_categories:image-classification",
+      "task_categories:tabular-classification",
+      "language:en",
+      "modality:image",
+      "modality:tabular",
+      "modality:text",
+      "region:us"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:26:03.177Z"
+  },
+  {
+    "id": "alice-io-cyber-gyms-vulnerability-detection",
+    "name": "cyber-gyms-vulnerability-detection",
+    "description": "HuggingFace dataset: ALICE-io/cyber-gyms-vulnerability-detection",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/ALICE-io/cyber-gyms-vulnerability-detection",
+    "size": "",
+    "license": "openmdw-1.1",
+    "year": 2026,
+    "tags": [
+      "task_categories:text-generation",
+      "language:en",
+      "format:json",
+      "modality:image",
+      "modality:tabular",
+      "modality:text",
+      "library:datasets",
+      "library:pandas"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:26:04.258Z"
+  },
+  {
+    "id": "lana-cybersecurity-circl-vulnerability",
+    "name": "circl-vulnerability",
+    "description": "HuggingFace dataset: LANA-CyberSecurity/circl-vulnerability",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/LANA-CyberSecurity/circl-vulnerability",
+    "size": "",
+    "license": "other",
+    "year": 2026,
+    "tags": [
+      "format:parquet",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:polars",
+      "library:mlcroissant",
+      "region:us",
+      "cybersecurity"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:26:04.259Z"
+  },
+  {
+    "id": "cybernative-code_vulnerability_security_dpo_v2",
+    "name": "Code_Vulnerability_Security_DPO_v2",
+    "description": "HuggingFace dataset: CyberNative/Code_Vulnerability_Security_DPO_v2",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/CyberNative/Code_Vulnerability_Security_DPO_v2",
+    "size": "",
+    "license": "apache-2.0",
+    "year": 2026,
+    "tags": [
+      "language:en",
+      "format:json",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:polars",
+      "library:mlcroissant",
+      "region:us"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:26:04.259Z"
+  },
+  {
+    "id": "xuviewer-mcp-vulnerability-dataset",
+    "name": "mcp-vulnerability-dataset",
+    "description": "HuggingFace dataset: XuViewer/mcp-vulnerability-dataset",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/XuViewer/mcp-vulnerability-dataset",
+    "size": "",
+    "license": "other",
+    "year": 2026,
+    "tags": [
+      "language:en",
+      "format:parquet",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:polars",
+      "library:mlcroissant",
+      "arxiv:2611.11104"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:26:04.259Z"
+  },
+  {
+    "id": "circl-vulnerability-cnvd",
+    "name": "Vulnerability-CNVD",
+    "description": "HuggingFace dataset: CIRCL/Vulnerability-CNVD",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/CIRCL/Vulnerability-CNVD",
+    "size": "",
+    "license": "cc-by-4.0",
+    "year": 2026,
+    "tags": [
+      "language:zh",
+      "format:parquet",
+      "format:optimized-parquet",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:polars",
+      "library:mlcroissant"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:26:04.259Z"
+  },
+  {
+    "id": "marcello-pichini-global-vulnerability-dataset",
+    "name": "global-vulnerability-dataset",
+    "description": "HuggingFace dataset: marcello-pichini/global-vulnerability-dataset",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/marcello-pichini/global-vulnerability-dataset",
+    "size": "",
+    "license": "other",
+    "year": 2026,
+    "tags": [
+      "language:en",
+      "region:us",
+      "cybersecurity",
+      "vulnerabilities",
+      "cve"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:26:04.259Z"
+  },
+  {
+    "id": "circl-vulnerability-fstec",
+    "name": "Vulnerability-FSTEC",
+    "description": "HuggingFace dataset: CIRCL/Vulnerability-FSTEC",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/CIRCL/Vulnerability-FSTEC",
+    "size": "",
+    "license": "cc-by-4.0",
+    "year": 2026,
+    "tags": [
+      "language:ru",
+      "format:parquet",
+      "format:optimized-parquet",
+      "modality:tabular",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:polars"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:26:04.259Z"
+  },
+  {
+    "id": "init5iv3-federated-ocpp1.6-intrusion-detection",
+    "name": "Federated-OCPP1.6-Intrusion-Detection",
+    "description": "HuggingFace dataset: init5iv3/Federated-OCPP1.6-Intrusion-Detection",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/init5iv3/Federated-OCPP1.6-Intrusion-Detection",
+    "size": "",
+    "license": "cc-by-4.0",
+    "year": 2026,
+    "tags": [
+      "format:csv",
+      "modality:tabular",
+      "modality:text",
+      "library:datasets",
+      "library:dask",
+      "library:polars",
+      "library:mlcroissant",
+      "arxiv:2502.01569"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:26:05.344Z"
+  },
+  {
+    "id": "witfoo-precinct6-cybersecurity",
+    "name": "precinct6-cybersecurity",
+    "description": "HuggingFace dataset: witfoo/precinct6-cybersecurity",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/witfoo/precinct6-cybersecurity",
+    "size": "",
+    "license": "apache-2.0",
+    "year": 2026,
+    "tags": [
+      "task_categories:text-classification",
+      "task_categories:graph-ml",
+      "language:en",
+      "format:parquet",
+      "modality:tabular",
+      "modality:text",
+      "library:datasets",
+      "library:pandas"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:26:06.435Z"
+  },
+  {
+    "id": "witfoo-precinct6-cybersecurity-100m",
+    "name": "precinct6-cybersecurity-100m",
+    "description": "HuggingFace dataset: witfoo/precinct6-cybersecurity-100m",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/witfoo/precinct6-cybersecurity-100m",
+    "size": "",
+    "license": "apache-2.0",
+    "year": 2026,
+    "tags": [
+      "task_categories:text-classification",
+      "task_categories:graph-ml",
+      "language:en",
+      "format:parquet",
+      "modality:tabular",
+      "modality:text",
+      "library:datasets",
+      "library:dask"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:26:06.435Z"
+  },
+  {
+    "id": "shresthsamyak-phishing-website-screenshots",
+    "name": "phishing-website-screenshots",
+    "description": "HuggingFace dataset: shresthsamyak/phishing-website-screenshots",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/shresthsamyak/phishing-website-screenshots",
+    "size": "",
+    "license": "other",
+    "year": 2026,
+    "tags": [
+      "task_categories:image-classification",
+      "format:imagefolder",
+      "modality:image",
+      "library:datasets",
+      "library:mlcroissant",
+      "region:us",
+      "phishing",
+      "cybersecurity"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:26:07.524Z"
+  },
+  {
+    "id": "tamarillo-agent-phishing-scam-2026",
+    "name": "agent-phishing-scam-2026",
+    "description": "HuggingFace dataset: Tamarillo/agent-phishing-scam-2026",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/Tamarillo/agent-phishing-scam-2026",
+    "size": "",
+    "license": "apache-2.0",
+    "year": 2026,
+    "tags": [
+      "task_categories:text-classification",
+      "language:en",
+      "language:de",
+      "language:es",
+      "language:fr",
+      "language:pt",
+      "language:ru",
+      "language:ar"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:26:07.524Z"
+  },
+  {
+    "id": "daveyd347-synthetic-phishing-emails",
+    "name": "synthetic-phishing-emails",
+    "description": "HuggingFace dataset: DaveyD347/synthetic-phishing-emails",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/DaveyD347/synthetic-phishing-emails",
+    "size": "",
+    "license": "apache-2.0",
+    "year": 2026,
+    "tags": [
+      "task_categories:text-classification",
+      "language:en",
+      "format:json",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:polars",
+      "library:mlcroissant"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:26:07.524Z"
+  },
+  {
+    "id": "infosec4tc-phishing-email-detection-synthetic",
+    "name": "phishing-email-detection-synthetic",
+    "description": "HuggingFace dataset: infosec4tc/phishing-email-detection-synthetic",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/infosec4tc/phishing-email-detection-synthetic",
+    "size": "",
+    "license": "cc-by-4.0",
+    "year": 2026,
+    "tags": [
+      "task_categories:text-classification",
+      "language:en",
+      "format:json",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:polars",
+      "library:mlcroissant"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:26:07.524Z"
+  },
+  {
+    "id": "febriyansyah-phishing-emails-multilingual",
+    "name": "phishing-emails-multilingual",
+    "description": "HuggingFace dataset: Febriyansyah/phishing-emails-multilingual",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/Febriyansyah/phishing-emails-multilingual",
+    "size": "",
+    "license": "mit",
+    "year": 2026,
+    "tags": [
+      "task_categories:text-classification",
+      "language:id",
+      "language:en",
+      "format:csv",
+      "modality:tabular",
+      "modality:text",
+      "library:datasets",
+      "library:pandas"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:26:07.524Z"
+  },
+  {
+    "id": "oltanom-turkish-phishing-synthetic",
+    "name": "turkish-phishing-synthetic",
+    "description": "HuggingFace dataset: Oltanom/turkish-phishing-synthetic",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/Oltanom/turkish-phishing-synthetic",
+    "size": "",
+    "license": "cc-by-4.0",
+    "year": 2026,
+    "tags": [
+      "task_categories:text-classification",
+      "task_ids:multi-class-classification",
+      "task_ids:multi-label-classification",
+      "annotations_creators:machine-generated",
+      "language_creators:machine-generated",
+      "source_datasets:original",
+      "language:tr",
+      "format:parquet"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:26:07.524Z"
+  },
+  {
+    "id": "lana-cybersecurity-ransomware-news",
+    "name": "ransomware-news",
+    "description": "HuggingFace dataset: LANA-CyberSecurity/ransomware-news",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/LANA-CyberSecurity/ransomware-news",
+    "size": "",
+    "license": "other",
+    "year": 2026,
+    "tags": [
+      "format:csv",
+      "modality:image",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:polars",
+      "library:mlcroissant",
+      "region:us"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:26:12.974Z"
+  },
+  {
+    "id": "fliarbi-ransomware-news-2019-2026",
+    "name": "ransomware-news-2019-2026",
+    "description": "HuggingFace dataset: fliarbi/ransomware-news-2019-2026",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/fliarbi/ransomware-news-2019-2026",
+    "size": "",
+    "license": "cc-by-nc-4.0",
+    "year": 2026,
+    "tags": [
+      "task_categories:tabular-classification",
+      "task_categories:time-series-forecasting",
+      "language:en",
+      "format:csv",
+      "modality:image",
+      "modality:text",
+      "library:datasets",
+      "library:pandas"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:26:12.974Z"
+  },
+  {
+    "id": "electricsheepafrica-africa-healthcare-ransomware",
+    "name": "africa-healthcare-ransomware",
+    "description": "HuggingFace dataset: electricsheepafrica/africa-healthcare-ransomware",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/electricsheepafrica/africa-healthcare-ransomware",
+    "size": "",
+    "license": "cc-by-4.0",
+    "year": 2026,
+    "tags": [
+      "task_categories:tabular-classification",
+      "task_categories:tabular-regression",
+      "multilinguality:monolingual",
+      "language:en",
+      "format:parquet",
+      "modality:tabular",
+      "modality:text",
+      "library:datasets"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:26:12.974Z"
+  },
+  {
+    "id": "jlb-jlb-android-ransomware-fcg-baseline",
+    "name": "android-ransomware-fcg-baseline",
+    "description": "HuggingFace dataset: JLB-JLB/android-ransomware-fcg-baseline",
+    "domain": [],
+    "source": "HuggingFace",
+    "url": "https://huggingface.co/datasets/JLB-JLB/android-ransomware-fcg-baseline",
+    "size": "",
+    "license": "mit",
+    "year": 2026,
+    "tags": [
+      "region:us",
+      "android-ransomware",
+      "function-call-graph",
+      "pytorch-geometric",
+      "graph-neural-network",
+      "cybersecurity"
+    ],
+    "format": "Parquet",
+    "papers_count": 0,
+    "threat_type": "",
+    "discovered_from": [
+      "huggingface"
+    ],
+    "relevance_score": 30,
+    "last_checked": "2026-12-28T00:26:12.974Z"
   },
   {
     "id": "nsl-kdd",
